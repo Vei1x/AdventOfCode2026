@@ -1,10 +1,10 @@
 namespace AdventOfCode2026;
 
-public class Day1 : IQuiz
+internal class Day1 : IQuiz
 {
     public void Solve()
     {
-        var identicalIds = File.ReadAllLines("data.txt")
+        var identicalIds = File.ReadAllLines("inputs/01.txt")
             .Select(int.Parse)
             .GroupBy(id => id)
             .ToDictionary(g => g.Key, g => g.Count() );

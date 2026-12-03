@@ -1,6 +1,6 @@
 ﻿namespace AdventOfCode2026;
 
-class Program
+public static class Program
 {
     public static void Main(string[] args)
     {
